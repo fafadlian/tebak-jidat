@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="description" content="Tebak kata ala Indonesia: game tebak-tebakan di HP seperti Heads Up, dengan deck makanan, kota, merek lokal, politik dan pop culture.">
-<meta name="theme-color" content="#d7141a">
+<meta name="theme-color" content="#1f5560">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tebak Jidat</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--red:#d7141a;--top:light-dark(#d7141a,#7d0c11);--low:light-dark(#fff,#150506);--ink:light-dark(#1d0b0b,#fbeeee);--mut:light-dark(#7a5c5c,#c9a9a9);--card:light-dark(#d7141a,#a8121a);--soft:light-dark(#fbeaea,#2a0c0f);--sheet:light-dark(#fff,#24090b);--play:light-dark(#d7141a,#a8121a);--sun:#ffcc29;--ok:#14a05a;--pass:#ff9f1c}
+:root{color-scheme:light dark;--red:#1f5560;--top:light-dark(#1f5560,#123840);--low:light-dark(#f7f3ec,#0f1d21);--ink:light-dark(#18292d,#eef3f2);--mut:light-dark(#5d6f72,#a7b8ba);--card:light-dark(#2b6d78,#235c66);--soft:light-dark(#ebe5d9,#1a2e33);--sheet:light-dark(#fff,#16282c);--play:light-dark(#1f5560,#163f47);--sun:#f2b45a;--ok:#2f9e6b;--pass:#e9a23b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -39,15 +39,15 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 @media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:32vh}}
 .low h2{font-size:24px;margin-bottom:14px}
 .decks{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-.deck{background:var(--card);color:#fff;border-radius:20px;padding:16px;text-align:left;display:grid;align-content:start;gap:6px;min-height:156px;box-shadow:0 6px 0 #8e0d11;transition:transform .1s,box-shadow .1s}
-.deck:active{transform:translateY(4px);box-shadow:0 2px 0 #8e0d11}
+.deck{background:var(--card);color:#fff;border-radius:20px;padding:16px;text-align:left;display:grid;align-content:start;gap:6px;min-height:156px;box-shadow:0 6px 0 #173f47;transition:transform .1s,box-shadow .1s}
+.deck:active{transform:translateY(4px);box-shadow:0 2px 0 #173f47}
 .deck svg{width:52px;height:52px}
 .deck b{font-size:19px;line-height:1.15}
 .deck small{font-size:13px;opacity:.88;line-height:1.35}
 .opts{display:flex;flex-wrap:wrap;gap:14px 32px;margin-top:28px;align-items:center}
 .opts label{font-weight:700;margin-right:10px}
 .seg{display:inline-flex;background:var(--soft);border-radius:999px;padding:4px}
-.seg button{padding:10px 16px;border-radius:999px;min-height:44px;font-weight:700}
+.seg button{background:transparent;padding:10px 16px;border-radius:999px;min-height:44px;font-weight:700}
 .seg button[aria-pressed=true]{background:var(--red);color:#fff}
 .how{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .how li{background:var(--soft);border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.4}
@@ -61,28 +61,21 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
    <h1>Tebak Jidat</h1>
    <p class="lede">Tebak kata ala Indonesia. Satu orang menaruh HP di dahi, teman-temannya kasih petunjuk tanpa menyebut katanya.</p>
   </div>
-  <svg viewBox="0 0 400 300" role="img" aria-label="Pemain menaruh HP di dahi bertuliskan Seblak, teman-teman memberi petunjuk">
-   <defs><clipPath id="hc"><circle cx="200" cy="205" r="78"/></clipPath></defs>
-   <g font-weight="800" font-size="17" text-anchor="middle" fill="#1d0b0b">
-    <path d="M100 74l20 22-4-24z" fill="#fff"/><rect x="10" y="34" width="112" height="42" rx="21" fill="#fff"/><text x="66" y="61">Pedas!</text>
-    <path d="M300 64l-22 26 30-18z" fill="#fff"/><rect x="282" y="24" width="112" height="42" rx="21" fill="#fff"/><text x="338" y="51">Kencur!</text>
-    <path d="M100 248l22-8-20-10z" fill="#fff"/><rect x="0" y="222" width="112" height="42" rx="21" fill="#fff"/><text x="56" y="249">Kerupuk!</text>
+  <svg viewBox="0 0 400 300" role="img" aria-label="HP menyamping bertuliskan Seblak, dikelilingi petunjuk dari teman-teman">
+   <g font-weight="800" font-size="17" text-anchor="middle" fill="#18292d">
+    <path d="M104 78l18 20-2-24z" fill="#fff"/><rect x="14" y="38" width="112" height="42" rx="21" fill="#fff"/><text x="70" y="65">Pedas!</text>
+    <path d="M296 70l-20 26 28-20z" fill="#fff"/><rect x="278" y="30" width="112" height="42" rx="21" fill="#fff"/><text x="334" y="57">Kencur!</text>
+    <path d="M110 232l22-12-24-6z" fill="#fff"/><rect x="6" y="214" width="112" height="42" rx="21" fill="#fff"/><text x="62" y="241">Kerupuk!</text>
+    <path d="M290 238l-22-14 26-4z" fill="#fff"/><rect x="282" y="222" width="112" height="42" rx="21" fill="#fff"/><text x="338" y="249">Kuah!</text>
    </g>
-   <path d="M120 300c6-30 40-44 80-44s74 14 80 44z" fill="#ffcc29"/>
-   <path d="M120 300c6-30 40-44 80-44v44z" fill="#f0b400"/>
-   <rect x="184" y="262" width="32" height="20" fill="#9c6239"/>
-   <circle cx="122" cy="218" r="13" fill="#b97a4f"/><circle cx="278" cy="218" r="13" fill="#9c6239"/>
-   <circle cx="200" cy="205" r="78" fill="#b97a4f"/>
-   <circle cx="236" cy="214" r="78" fill="#9c6239" clip-path="url(#hc)"/>
-   <path d="M126 200c-6-62 32-92 74-92s80 30 74 92c-8-30-34-46-74-46s-66 16-74 46z" fill="#2a1410"/>
-   <ellipse cx="172" cy="214" rx="12" ry="10" fill="#fff"/><ellipse cx="228" cy="214" rx="12" ry="10" fill="#fff"/>
-   <circle cx="172" cy="208" r="5.5" fill="#1d0b0b"/><circle cx="228" cy="208" r="5.5" fill="#1d0b0b"/>
-   <path d="M176 240q24 26 48 0z" fill="#5a1a14"/><path d="M188 246q12 8 24 0q-12 10-24 0z" fill="#e0646a"/>
-   <rect x="118" y="116" width="164" height="68" rx="13" fill="#15151a"/>
-   <rect x="126" y="123" width="148" height="54" rx="7" fill="#fff"/>
-   <text x="200" y="160" text-anchor="middle" font-size="27" font-weight="800" fill="#d7141a">SEBLAK</text>
-   <ellipse cx="116" cy="152" rx="16" ry="24" fill="#b97a4f"/><ellipse cx="284" cy="152" rx="16" ry="24" fill="#9c6239"/>
-   <path d="M108 140h14M108 152h14M108 164h14" stroke="#8a5330" stroke-width="2.5" stroke-linecap="round"/>
+   <g transform="rotate(-6 200 150)">
+    <rect x="96" y="96" width="208" height="112" rx="22" fill="#0f1a1d"/>
+    <rect x="108" y="106" width="184" height="92" rx="12" fill="#fff"/>
+    <circle cx="101" cy="152" r="3" fill="#3a4a4e"/>
+    <text x="200" y="164" text-anchor="middle" font-size="34" font-weight="800" fill="#1f5560">SEBLAK</text>
+   </g>
+   <path d="M330 120q16 30 0 60M344 108q24 42 0 84" fill="none" stroke="#f2b45a" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+   <path d="M70 120q-16 30 0 60M56 108q-24 42 0 84" fill="none" stroke="#f2b45a" stroke-width="5" stroke-linecap="round" opacity=".9"/>
   </svg>
  </div>
 </header>
@@ -119,7 +112,7 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 #cnum{font-size:min(44vmin,260px);font-weight:800;line-height:1}
 #vCount p{margin:0;font-size:20px;font-weight:700;opacity:.9}
 #timer{position:absolute;top:12px;left:50%;transform:translateX(-50%);font-weight:800;font-size:28px;background:rgba(0,0,0,.22);padding:2px 20px;border-radius:999px;z-index:3}
-#timer.low{background:#1d0b0b}
+#timer.low{background:#f2b45a;color:#1d1d1d}
 #bX{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.22);font-size:20px;z-index:5}
 #xmsg{position:absolute;top:60px;left:12px;font-size:14px;font-weight:700;z-index:5}
 #word{position:relative;z-index:2;pointer-events:none;font-weight:800;line-height:1.04;letter-spacing:-.01em;overflow-wrap:normal;word-break:keep-all;hyphens:none}
@@ -130,7 +123,7 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 .zone span{font-size:15px;font-weight:700;opacity:.85}
 #flash{position:absolute;inset:0;display:none;place-items:center;z-index:4;font-weight:800;font-size:min(16vmin,110px);pointer-events:none}
 #flash.on{display:grid}
-#flash.ok{background:var(--ok)}#flash.pass{background:var(--pass);color:#1d0b0b}#flash.end{background:#1d0b0b}
+#flash.ok{background:var(--ok)}#flash.pass{background:var(--pass);color:#1d0b0b}#flash.end{background:#0f1a1d}
 </style>
 <div id="stage" data-rot="0">
  <div id="vReady" class="v">
