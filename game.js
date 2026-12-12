@@ -139,6 +139,10 @@ function clock() {
   const left = Math.max(0, Math.ceil((G.end - performance.now()) / 1000));
   if (left !== G.sec) { G.sec = left; $('timer').textContent = left; if (left <= 5 && left > 0) beep(980, .06, 'square', .08) }
   $('timer').classList.toggle('low', left <= 10);
+  // Time bar: shrinks from full to empty over the round.
+  const frac = Math.max(0, (G.end - performance.now()) / (S.dur * 1000));
+  $('tbar').firstChild.style.transform = 'scaleX(' + frac.toFixed(4) + ')';
+  $('tbar').classList.toggle('low', left <= 10);
   if (left <= 0) over();
 }
 function next() {
@@ -157,7 +161,7 @@ function answer(ok) {
 }
 function over() {
   if (!G || G.over) return; G.over = true; G.busy = true; clearInterval(G.iv);
-  if (G.cur) G.res.push({ w: G.cur, ok: false }); G.cur = null;
+  if (G.cur) G.res.push({ w: G.cur, ok: false, t: true }); G.cur = null;   // word on screen when time ran out
   flash('end', 'Waktu habis!'); beep(220, .7, 'sawtooth', .12); buzz(300);
   tmr = setTimeout(results, 1300);
 }
@@ -167,9 +171,10 @@ function results() {
   const ok = G.res.filter(r => r.ok).length, ol = $('rList');
   $('rDeck').textContent = D[G.k].n;
   $('rScore').textContent = ok;
-  $('rSub').textContent = G.res.length + ' kata dimainkan · ' + (G.res.length - ok) + ' dilewati';
+  const to = G.res.filter(r => r.t).length;
+  $('rSub').textContent = G.res.length + ' kata dimainkan · ' + (G.res.length - ok - to) + ' dilewati' + (to ? ' · ' + to + ' waktu habis' : '');
   ol.textContent = '';
-  for (const r of G.res) { const li = document.createElement('li'), m = document.createElement('span'); li.className = r.ok ? 'y' : 'n'; m.textContent = r.ok ? '✓' : '✗'; li.append(m, document.createTextNode(r.w)); ol.append(li) }
+  for (const r of G.res) { const li = document.createElement('li'), m = document.createElement('span'); li.className = r.ok ? 'y' : 'n'; m.textContent = r.ok ? '✓' : r.t ? '⏱' : '✗'; li.append(m, document.createTextNode(r.w)); if (r.t) { const e = document.createElement('em'); e.textContent = 'waktu habis'; li.append(e) } ol.append(li) }
   if (!G.res.length) { const li = document.createElement('li'); li.className = 'n'; li.textContent = 'Belum ada kata yang dimainkan.'; ol.append(li) }
   clearInterval(G.iv); G = null; sleep(); unfs(); unflash(); layout(); show('res');
 }
