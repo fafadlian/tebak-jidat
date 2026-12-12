@@ -113,6 +113,9 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 #vCount p{margin:0;font-size:20px;font-weight:700;opacity:.9}
 #timer{position:absolute;top:12px;left:50%;transform:translateX(-50%);font-weight:800;font-size:28px;background:rgba(0,0,0,.22);padding:2px 20px;border-radius:999px;z-index:3}
 #timer.low{background:#f2b45a;color:#1d1d1d}
+#tbar{position:absolute;top:0;left:0;right:0;height:8px;background:rgba(0,0,0,.22);z-index:3}
+#tbar i{display:block;height:100%;width:100%;background:var(--sun);transform-origin:0 50%;transition:transform .2s linear}
+#tbar.low i{background:#fff}
 #bX{position:absolute;top:10px;left:10px;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.22);font-size:20px;z-index:5}
 #xmsg{position:absolute;top:60px;left:12px;font-size:14px;font-weight:700;z-index:5}
 #word{position:relative;z-index:2;pointer-events:none;font-weight:800;line-height:1.04;letter-spacing:-.01em;overflow-wrap:normal;word-break:keep-all;hyphens:none}
@@ -142,6 +145,7 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
  <div id="vPlay" class="v">
   <button id="bX" aria-label="Keluar dari ronde">✕</button>
   <span id="xmsg" hidden>Ketuk ✕ lagi untuk keluar</span>
+  <div id="tbar" aria-hidden="true"><i></i></div>
   <div id="timer">60</div>
   <div id="zTop" class="zone"><span>Lewati ↑</span></div>
   <div id="zBot" class="zone"><span>Benar ↓</span></div>
@@ -163,6 +167,7 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 #rList li span{flex:none;width:1.1em;color:var(--ok);font-weight:800}
 #rList li.n{color:var(--mut);font-weight:500}
 #rList li.n span{color:var(--mut)}
+#rList li em{margin-left:auto;flex:none;font-style:normal;font-size:13px;font-weight:700;color:var(--ink);background:var(--soft);border-radius:999px;padding:2px 10px}
 #res .row{justify-content:flex-start}
 </style>
 <div class="band"><div class="wrap">
