@@ -18,6 +18,8 @@ One player holds the phone to their forehead with the screen facing their friend
 | Merek Lokal | 104 | Food and drink, toiletries, apps, banks, shops |
 | Politik | 115 | Current and past figures, parties, political terms |
 | Pop Culture | 140 | Singers, celebrities, bands, songs, sinetron, films, viral moments |
+| Hewan | 88 | Pets, farm animals, wildlife, sea creatures, insects |
+| Profesi | 84 | Jobs from dokter to tukang parkir |
 | Campur Semua | all | Every deck mixed together |
 
 Word lists were put together in December 2026. Within a deck, words aren't repeated across rounds until most of the deck has been played. This is remembered in the browser.
