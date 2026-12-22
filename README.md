@@ -18,6 +18,9 @@ One player holds the phone to their forehead with the screen facing their friend
 | Merek Lokal | 104 | Food and drink, toiletries, apps, banks, shops |
 | Politik | 115 | Current and past figures, parties, political terms |
 | Pop Culture | 140 | Singers, celebrities, bands, songs, sinetron, films, viral moments |
+| Karakter: Agama, Mitos & Legenda | 82 | Religious figures, folklore, wayang, ghosts, world myths |
+| Karakter: Anime & Kartun | 68 | Anime, Indonesian and Malaysian cartoons, animated films |
+| Karakter: Film & Serial | 91 | Live-action films, streaming series, superheroes, horror |
 | Hewan | 88 | Pets, farm animals, wildlife, sea creatures, insects |
 | Profesi | 84 | Jobs from dokter to tukang parkir |
 | Campur Semua | all | Every deck mixed together |
