@@ -23,6 +23,7 @@ One player holds the phone to their forehead with the screen facing their friend
 | Karakter: Film & Serial | 91 | Live-action films, streaming series, superheroes, horror |
 | Hewan | 88 | Pets, farm animals, wildlife, sea creatures, insects |
 | Profesi | 84 | Jobs from dokter to tukang parkir |
+| Tebak Gerakan | 86 | Actions to mime without talking, phone on the table |
 | Campur Semua | all | Every deck mixed together |
 
 Word lists were put together in December 2026. Within a deck, words aren't repeated across rounds until most of the deck has been played. This is remembered in the browser.
@@ -36,6 +37,8 @@ Word lists were put together in December 2026. Within a deck, words aren't repea
 5. When time is up, you get the score and a list of every word.
 
 **Tap mode:** if motion sensors aren't available, or *Kontrol → Ketuk* is chosen, tap the **bottom half** for correct and the **top half** to skip. If the phone's rotation lock keeps the page in portrait, the **Putar layar** button turns the game screen sideways.
+
+**Table mode:** decks marked `cara: "meja"` are for miming. The phone lies on the table, the person miming sees the word, and the group guesses. **Swipe up = Benar**, **swipe down = Lewati**. Tilt and the *Kontrol* setting are ignored for these decks. In *Campur Semua* their words are played on the forehead like any other.
 
 Settings: round length of 60, 90 or 120 seconds, and tilt or tap controls.
 
@@ -64,6 +67,8 @@ makanan: {
 
 - **Add words:** add lines to a deck's `kata` list. Duplicates are removed when the game loads.
 - **Add a deck:** copy a block, give it a new key (for example `hewan`), and fill in `nama`, `deskripsi` and `kata`. It shows up as a new card automatically and is included in *Campur Semua*. To give it its own icon, add an SVG under the same key in the `IC` object in `game.js`. Otherwise it gets a generic card icon.
+
+- **Make it a table deck:** add `cara: "meja",` under `deskripsi` to play it with the phone on the table and swipes instead of tilt.
 
 ## Files
 

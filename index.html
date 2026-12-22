@@ -120,9 +120,12 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 #xmsg{position:absolute;top:60px;left:12px;font-size:14px;font-weight:700;z-index:5}
 #word{position:relative;z-index:2;pointer-events:none;font-weight:800;line-height:1.04;letter-spacing:-.01em;overflow-wrap:normal;word-break:keep-all;hyphens:none}
 .zone{position:absolute;left:0;right:0;height:50%;display:none;z-index:1;padding:16px 18px}
-#game.tap .zone{display:flex}
+#game.tap .zone,#game.swipe .zone{display:flex}
+#game.swipe #vPlay{touch-action:none}
 #zTop{top:0;justify-content:flex-end;align-items:flex-start;padding-top:62px}
 #zBot{bottom:0;justify-content:flex-end;align-items:flex-end}
+#game.swipe .zone{justify-content:center}
+#game.swipe .zone span{font-size:18px;opacity:1}
 .zone span{font-size:15px;font-weight:700;opacity:.85}
 #flash{position:absolute;inset:0;display:none;place-items:center;z-index:4;font-weight:800;font-size:min(16vmin,110px);pointer-events:none}
 #flash.on{display:grid}
@@ -131,7 +134,7 @@ h1,h2{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
 <div id="stage" data-rot="0">
  <div id="vReady" class="v">
   <div class="rd">
-   <h2>Taruh HP di dahi</h2>
+   <h2 id="rdTitle">Taruh HP di dahi</h2>
    <p id="rdHint">Layar menghadap teman-temanmu.</p>
    <p id="rdNote" class="note"></p>
    <div class="row">
